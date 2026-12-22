@@ -5,6 +5,7 @@
 2. watch and there models
     ex:  class ---- watch brand casio
          objectsm ---- analog and digital watches
+
 3. college and departments
     ex:  class ---- softlogics
          objects ---- markting and CCNA
